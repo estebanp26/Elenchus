@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="prompt-box">
+  <h2>Hazme una pregunta filosófica o compleja</h2>
+  <p>Ej: ¿Es más importante el conocimiento o la imaginación? ¿La libertad existe sin
+     responsabilidad? ¿Vale más el amor que la razón?</p>
+
+  <form action="/debate" method="post">
+    <textarea name="question" rows="3" placeholder="Escribe tu pregunta..." required></textarea>
+    <button type="submit">Debatir</button>
+  </form>
+</section>
+{% endblock %}

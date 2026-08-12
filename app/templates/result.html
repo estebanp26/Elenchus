@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="result-box">
+  <h2>{{ question }}</h2>
+
+  <article class="essay {% if not has_sources %}essay--no-sources{% endif %}">
+    {% for paragraph in essay.split("\n\n") %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+  </article>
+
+  {% if has_sources %}
+  <section class="sources">
+    <h3>Fuentes usadas (similitud semántica con tu pregunta)</h3>
+    <ul>
+      {% for s in sources %}
+      <li>
+        <span class="quote-text">&ldquo;{{ s.text }}&rdquo;</span>
+        <span class="quote-author">— {{ s.author }}</span>
+        <span class="quote-score">score: {{ s.score }}</span>
+        {% if s.tags %}
+        <span class="quote-tags">[{{ s.tags | join(", ") }}]</span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <a class="back-link" href="/">← Hacer otra pregunta</a>
+</section>
+{% endblock %}

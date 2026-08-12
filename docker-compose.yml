@@ -1,0 +1,10 @@
+services:
+  elenchus:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # opcional: si la definís, el ensayo lo redacta Claude (mejor prosa),
+      # respetando igual la restricción de citar solo lo recuperado.
+      # si no la definís, usa el generador de plantillas local (sin costo, sin red).
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}

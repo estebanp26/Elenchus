@@ -1,0 +1,122 @@
+:root {
+  --ink: #1b1b1b;
+  --paper: #f6f1e7;
+  --accent: #8b1e2f;
+  --muted: #6f6a5e;
+  --border: #d9cfb8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Iowan Old Style", serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.site-header {
+  padding: 2.5rem 1.5rem 1rem;
+  text-align: center;
+  border-bottom: 2px solid var(--accent);
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
+.tagline {
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+
+main {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.prompt-box textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 1.05rem;
+  padding: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #fffdf8;
+  resize: vertical;
+}
+
+.prompt-box button {
+  margin-top: 0.8rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.6rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.prompt-box button:hover { background: #6f1624; }
+
+.essay {
+  background: #fffdf8;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  padding: 1.4rem 1.6rem;
+  border-radius: 4px;
+  font-size: 1.08rem;
+}
+
+.essay--no-sources {
+  border-left-color: var(--muted);
+  color: var(--muted);
+  font-style: italic;
+}
+
+.sources { margin-top: 1.8rem; }
+
+.sources h3 {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sources ul { list-style: none; padding: 0; }
+
+.sources li {
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.95rem;
+}
+
+.quote-text { font-style: italic; }
+.quote-author { color: var(--accent); margin-left: 0.4rem; }
+.quote-score, .quote-tags {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-family: monospace;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 1.6rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
